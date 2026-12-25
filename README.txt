@@ -6,6 +6,7 @@ CONTENTS
 - script.js: mobile menu, scroll progress, reveal animations, and contact form
 - assets/profile.png: edited professional profile photo (earrings removed)
 - assets/fixops-dashboard.webp: FIXOPS dashboard screenshot
+- assets/constructify-dashboard.webp: Constructify site overview dashboard screenshot
 - assets/favicon.svg: browser tab icon
 
 OPEN LOCALLY
@@ -28,7 +29,7 @@ PUBLISH WITH GITHUB PAGES
 BEFORE SHARING
 - Test all navigation links and the email form.
 - Confirm that the FIXOPS public link is still available and that you are comfortable showing the live system.
-- Add additional project screenshots only when you have them ready.
+- Both FIXOPS and Constructify project previews are included in the Selected Work section.
 
 TECHNOLOGIES
 HTML, CSS, JavaScript. FIXOPS project description reflects the technologies supplied by the owner: HTML, CSS, JavaScript, Java backend, and SQL database using XAMPP locally.
